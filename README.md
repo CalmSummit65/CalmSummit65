@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hey, I'm CalmSummit65
 
-<!--
-**CalmSummit65/CalmSummit65** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend developer · Exploring compilers and runtimes
 
-Here are some ideas to get you started:
+**Things I build with:** `Bash` · `C++` · `Kotlin & Android` · `OCaml` · `Dart` · `Go & Docker` · `C & Linux`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Off the clock
+
+- ⚡ I debug better after coffee.
+
+### Things I'm into
+
+- databases
+- automation
+
+_Happy coding!_
+
+---
+
+_Premature optimization is the root of all evil. — Donald Knuth_
